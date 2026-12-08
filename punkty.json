@@ -1,0 +1,41 @@
+{
+  "projectName": "Katowice Night Half marathon 2027",
+  "generatedAt": "2026-12-08T12:46:43.283Z",
+  "drawnRoutes": {
+    "SM": [],
+    "HM": [],
+    "UM": []
+  },
+  "points": [
+    {
+      "typ": "Punkt kibicowania",
+      "numer": "LID-001",
+      "sektor": "",
+      "liczba_osob": 1,
+      "telefon": "",
+      "uwagi": "Punkt kibicowania 1",
+      "lat": 50.2337283093557,
+      "lng": 19.027590751647953
+    },
+    {
+      "typ": "Punkt kibicowania",
+      "numer": "LID-002",
+      "sektor": "",
+      "liczba_osob": 1,
+      "telefon": "",
+      "uwagi": "Punkt kibicowania 2",
+      "lat": 50.24399392075246,
+      "lng": 19.083895683288578
+    },
+    {
+      "typ": "Punkt kibicowania",
+      "numer": "LID-003",
+      "sektor": "",
+      "liczba_osob": 1,
+      "telefon": "",
+      "uwagi": "Punkt kibicowania 3",
+      "lat": 50.26901737441282,
+      "lng": 19.04213905334473
+    }
+  ]
+}
